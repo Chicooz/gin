@@ -6,6 +6,7 @@ toolchain go1.24.7
 
 require (
 	github.com/bytedance/sonic v1.14.2
+	github.com/gin-gonic/gin v1.8.0
 	github.com/gin-contrib/sse v1.1.0
 	github.com/go-playground/validator/v10 v10.28.0
 	github.com/goccy/go-json v0.10.5
